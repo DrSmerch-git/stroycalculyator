@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Калькулятор грунтовки: сколько литров нужно на стены</title>
+  <meta name="description" content="Рассчитайте расход грунтовки по площади, числу слоёв и норме расхода для вашего основания. Калькулятор покажет литры, канистры и стоимость.">
+  <link rel="canonical" href="https://stroycalculyator.ru/kalkulyator-gruntovki/">
+  <meta name="theme-color" content="#0e7c66">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e7c66'/%3E%3Cpath d='M10 9h12M10 14h5M18 14h4M10 19h5M18 19h4' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Калькулятор грунтовки">
+  <meta property="og:description" content="Литры и канистры грунтовки по площади, слоям и типу основания.">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Калькулятор грунтовки",
+        "url": "https://stroycalculyator.ru/kalkulyator-gruntovki/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "inLanguage": "ru-RU",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://stroycalculyator.ru/" },
+          { "@type": "ListItem", "position": 2, "name": "Калькулятор грунтовки" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Сколько грунтовки нужно на 1 м²?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ориентир - 1 литр на 8-10 м² в один слой, то есть 0,1-0,12 л на 1 м². На пористом кирпиче и старой штукатурке расход выше: 0,15-0,2 л на 1 м², на гипсокартоне ниже - 0,05-0,08."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Зачем наносить грунтовку в два слоя?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Первый слой впитывается в основание и связывает пыль, второй выравнивает впитываемость. Без второго слоя штукатурка, шпаклёвка или краска сохнет неравномерно и ложится пятнами."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Чем грунтовка отличается от пропитки и праймера?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "По сути это одно и то же с разными названиями: состав наносится на основание перед отделкой, чтобы уменьшить впитывание и улучшить сцепление. Праймером чаще называют битумный или специальный состав под гидроизоляцию и стяжку."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Нужно ли грунтовать перед шпаклёвкой и краской?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Да. Перед шпаклёвкой грунт снижает впитываемость и не даёт смеси быстро отдавать воду. Перед краской грунт выравнивает впитывание, иначе на одном участке краска ляжет темнее, чем на другом."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header__in">
+    <a class="logo" href="../">
+      <span class="logo__mark">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" stroke="#fff" stroke-width="1.7"/>
+          <path d="M8 9h8M8 13h3M14 13h2M8 17h3M14 17h2" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </span>
+      СтройКалькулятор
+    </a>
+    <nav class="nav" aria-label="Калькуляторы">
+      <a href="../kalkulyator-plitki/">Плитка</a>
+      <a href="../kalkulyator-kleya-dlya-plitki/">Клей для плитки</a>
+      <a href="../kalkulyator-zatirki-dlya-shvov/">Затирка</a>
+      <a href="../kalkulyator-gidroizolyacii/">Гидроизоляция</a>
+      <a href="../kalkulyator-gruntovki/" aria-current="page">Грунтовка</a>
+      <a href="../kalkulyator-laminata/">Ламинат</a>
+      <a href="../kalkulyator-oboev/">Обои</a>
+      <a href="../kalkulyator-kraski/">Краска</a>
+      <a href="../kalkulyator-styazhki/">Стяжка</a>
+      <a href="../kalkulyator-nalivnogo-pola/">Наливной пол</a>
+      <a href="../kalkulyator-gipsokartona/">Гипсокартон</a>
+      <a href="../kalkulyator-shtukaturki/">Штукатурка</a>
+      <a href="../kalkulyator-utepleniya/">Утеплитель</a>
+      <a href="../kalkulyator-shpaklevki/">Шпаклёвка</a>
+      <a href="../kalkulyator-plintusa/">Плинтус</a>
+      <a href="../kalkulyator-kirpicha/">Кирпич</a>
+      <a href="../kalkulyator-gazobloka/">Газоблок</a>
+      <a href="../kalkulyator-betona/">Бетон</a>
+      <a href="../kalkulyator-peregorodki-iz-gipsokartona/">Перегородка</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page">
+
+  <nav class="breadcrumbs" aria-label="Хлебные крошки">
+    <a href="../">Главная</a><span>/</span>Калькулятор грунтовки
+  </nav>
+
+  <div class="calc-head">
+    <h1>Калькулятор грунтовки</h1>
+    <p class="lead">Считает литры и канистры грунтовки по площади, числу слоёв и норме расхода для конкретного основания. Подходит для стен, потолков и полов перед любой отделкой.</p>
+  </div>
+
+  <div class="calc-layout">
+    <div class="calc-panel">
+      <div id="calc"></div>
+    </div>
+    <div class="result">
+      <div class="result-card" id="result" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <section class="section prose">
+    <h2>Как считается количество грунтовки</h2>
+    <ul>
+      <li><strong>Объём</strong> = площадь × число слоёв × норма расхода на 1 м² × (1 + запас).</li>
+      <li><strong>Канистры</strong> = объём ÷ объём канистры, с округлением вверх.</li>
+      <li><strong>Норму расхода</strong> берут с канистры производителя: у разных составов она отличается.</li>
+    </ul>
+
+    <h3>Пример: 50 м², два слоя, норма 0,1 л на 1 м²</h3>
+    <p>Объём 50 × 2 × 0,1 = 10 л. С запасом 10 % - <strong>11 литров</strong>, то есть <strong>2 канистры</strong> по 10 л. На один слой той же площади хватило бы одной канистры.</p>
+
+    <h2>Нормы расхода по основаниям</h2>
+    <ul>
+      <li><strong>Гипсокартон и гипсовая штукатурка</strong> - 0,05-0,08 л на 1 м²: впитывают мало.</li>
+      <li><strong>Бетон и цементная штукатурка</strong> - 0,1-0,15 л на 1 м².</li>
+      <li><strong>Кирпич и старая штукатурка</strong> - 0,15-0,2 л на 1 м², иногда нужен третий слой.</li>
+      <li><strong>Дерево и ОСП</strong> - 0,08-0,12 л на 1 м², но состав нужен специальный.</li>
+      <li><strong>Полы под стяжку</strong> - праймер наносится обильнее, 0,2-0,3 л на 1 м².</li>
+    </ul>
+
+    <h3>О чём стоит помнить</h3>
+    <ul>
+      <li>Два слоя - стандарт: первый связывает пыль, второй выравнивает впитываемость.</li>
+      <li>Между слоями дают высохнуть 2-4 часа, наносят валиком или макловицей, углы - кистью.</li>
+      <li>Разбавлять грунт водой можно только если это разрешил производитель: у дешёвых составов концентрат не рассчитан на разбавление больше указанного.</li>
+      <li>Грунт наносят на очищенное основание: на пыли и на масляных пятнах он не работает.</li>
+      <li>Работать при температуре выше +5 °C, иначе состав не полимеризуется.</li>
+    </ul>
+
+    <p>Расход штукатурки считают в <a href="../kalkulyator-shtukaturki/">калькуляторе штукатурки</a>, шпаклёвки - в <a href="../kalkulyator-shpaklevki/">калькуляторе шпаклёвки</a>, а грунт под гидроизоляцию в санузле - в <a href="../kalkulyator-gidroizolyacii/">калькуляторе гидроизоляции</a>.</p>
+  </section>
+
+  <section class="section">
+    <h2>Частые вопросы</h2>
+    <div class="faq">
+      <details>
+        <summary>Сколько грунтовки нужно на 1 м²?</summary>
+        <p>Ориентир - 1 литр на 8-10 м² в один слой, то есть 0,1-0,12 л на 1 м². На пористом кирпиче и старой штукатурке расход выше: 0,15-0,2 л на 1 м², на гипсокартоне ниже - 0,05-0,08.</p>
+      </details>
+      <details>
+        <summary>Зачем наносить грунтовку в два слоя?</summary>
+        <p>Первый слой впитывается в основание и связывает пыль, второй выравнивает впитываемость. Без второго слоя штукатурка, шпаклёвка или краска сохнет неравномерно и ложится пятнами.</p>
+      </details>
+      <details>
+        <summary>Чем грунтовка отличается от пропитки и праймера?</summary>
+        <p>По сути это одно и то же с разными названиями: состав наносится на основание перед отделкой, чтобы уменьшить впитывание и улучшить сцепление. Праймером чаще называют битумный или специальный состав под гидроизоляцию и стяжку.</p>
+      </details>
+      <details>
+        <summary>Нужно ли грунтовать перед шпаклёвкой и краской?</summary>
+        <p>Да. Перед шпаклёвкой грунт снижает впитываемость и не даёт смеси быстро отдавать воду. Перед краской грунт выравнивает впитывание, иначе на одном участке краска ляжет темнее, чем на другом.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="page">
+    <div class="site-footer__row">
+      <div>© <span id="year">2026</span> СтройКалькулятор</div>
+      <nav class="site-footer__links" aria-label="Калькуляторы в подвале">
+        <a href="../kalkulyator-plitki/">Плитка</a>
+        <a href="../kalkulyator-kleya-dlya-plitki/">Клей для плитки</a>
+        <a href="../kalkulyator-zatirki-dlya-shvov/">Затирка</a>
+        <a href="../kalkulyator-gidroizolyacii/">Гидроизоляция</a>
+        <a href="../kalkulyator-gruntovki/">Грунтовка</a>
+        <a href="../kalkulyator-laminata/">Ламинат</a>
+        <a href="../kalkulyator-oboev/">Обои</a>
+        <a href="../kalkulyator-kraski/">Краска</a>
+        <a href="../kalkulyator-styazhki/">Стяжка</a>
+        <a href="../kalkulyator-nalivnogo-pola/">Наливной пол</a>
+        <a href="../kalkulyator-gipsokartona/">Гипсокартон</a>
+        <a href="../kalkulyator-shtukaturki/">Штукатурка</a>
+        <a href="../kalkulyator-utepleniya/">Утеплитель</a>
+        <a href="../kalkulyator-shpaklevki/">Шпаклёвка</a>
+        <a href="../kalkulyator-plintusa/">Плинтус</a>
+        <a href="../kalkulyator-kirpicha/">Кирпич</a>
+        <a href="../kalkulyator-gazobloka/">Газоблок</a>
+        <a href="../kalkulyator-betona/">Бетон</a>
+        <a href="../kalkulyator-peregorodki-iz-gipsokartona/">Перегородка</a>
+      </nav>
+    </div>
+    <p class="disclaimer"><a href="../politika-konfidencialnosti/">Политика конфиденциальности</a></p>
+    <p class="disclaimer">Расчёты носят справочный характер и не заменяют проектную документацию. Количество материала зависит от раскладки, геометрии помещения и партии товара - уточняйте у продавца перед покупкой.</p>
+  </div>
+</footer>
+
+<script src="../assets/calc.js"></script>
+<script>
+(function () {
+  'use strict';
+  var C = window.Calc;
+
+  C.mount(document.getElementById('calc'), {
+    title: 'Расчёт грунтовки',
+    siteName: 'СтройКалькулятор',
+    resultEl: document.getElementById('result'),
+    fields: [
+      { key: 'area', type: 'number', label: 'Площадь обработки', unit: 'м²', value: 50, step: 1, min: 1, group: 'Площадь',
+        hint: 'стены или потолок: площадь под отделку' },
+      { key: 'sloi', type: 'select', label: 'Число слоёв', value: '2', group: 'Площадь', options: [
+        { v: '1', t: '1 слой' },
+        { v: '2', t: '2 слоя (стандарт)' },
+        { v: '3', t: '3 слоя (пористое основание)' }
+      ]},
+
+      { key: 'rashod', type: 'number', label: 'Норма расхода', unit: 'л/м² на слой', value: 0.1, step: 0.01, min: 0.01, group: 'Состав',
+        hint: 'ГКЛ 0,05-0,08; бетон 0,1-0,15; кирпич 0,15-0,2' },
+      { key: 'kanistra', type: 'select', label: 'Объём канистры', value: '10', group: 'Состав', options: [
+        { v: '5', t: '5 л' },
+        { v: '10', t: '10 л' },
+        { v: '20', t: '20 л' }
+      ]},
+      { key: 'zapas', type: 'select', label: 'Запас', value: '10', group: 'Состав', options: [
+        { v: '0', t: 'Без запаса' },
+        { v: '5', t: '5 %' },
+        { v: '10', t: '10 %' }
+      ]},
+
+      { key: 'price', type: 'number', label: 'Цена за канистру', unit: '₽', value: '', step: 50, min: 0, group: 'Покупка (необязательно)',
+        hint: 'оставьте пустым, если стоимость не нужна' }
+    ],
+
+    compute: function (v) {
+      if (v.area <= 0) return { error: 'Укажите площадь обработки больше нуля.' };
+      if (v.rashod <= 0) return { error: 'Укажите норму расхода больше нуля.' };
+
+      var volume = v.area * v.sloi * v.rashod * (1 + v.zapas / 100);
+      var can = parseFloat(v.kanistra);
+      var cans = C.ceil(volume / can);
+      var boughtL = cans * can;
+
+      var rows = [
+        { label: 'Площадь обработки', value: C.fmt(v.area, 0) + ' м²' },
+        { label: 'Слоёв', value: v.sloi },
+        { label: 'Норма расхода', value: C.fmt(v.rashod, 2) + ' л/м²' },
+        { label: 'Объём грунтовки', value: C.fmt(volume, 2) + ' л' },
+        { label: 'Канистр по ' + C.fmt(can, 0) + ' л', value: C.fmt(cans, 0) + ' шт', total: true },
+        { label: 'Будет куплено', value: C.fmt(boughtL, 0) + ' л' }
+      ];
+
+      var formula = [
+        'Объём = ' + C.fmt(v.area, 0) + ' × ' + v.sloi + ' × ' + C.fmt(v.rashod, 2) +
+          (v.zapas > 0 ? ' × ' + C.fmt(1 + v.zapas / 100, 2) : '') + ' = ' + C.fmt(volume, 2) + ' л',
+        'Канистр = ' + C.fmt(volume, 2) + ' ÷ ' + C.fmt(can, 0) + ' = ' + C.fmt(volume / can, 2) + ' → ' + C.fmt(cans, 0) + ' шт'
+      ];
+
+      var cost = 0;
+      if (v.price > 0) {
+        cost = cans * v.price;
+        rows.push({ label: 'Стоимость', value: C.money(cost), total: true });
+        formula.push('Стоимость = ' + C.fmt(cans, 0) + ' × ' + C.fmt(v.price, 0) + ' = ' + C.money(cost));
+      }
+
+      var notes = [];
+      if (v.sloi === '1') {
+        notes.push({ text: 'Одного слоя хватает на плотных основаниях. На кирпиче и старой штукатурке нужен второй слой, иначе впитывание останется неравномерным.' });
+      }
+      if (v.rashod >= 0.15) {
+        notes.push({ text: 'Норма 0,15 л и выше - это пористое основание. Возможно, понадобится третий слой, особенно на кирпиче.' });
+      }
+      notes.push({ text: 'Между слоями дают высохнуть 2-4 часа. Наносят валиком или макловицей, углы и примыкания - кистью.' });
+      notes.push({ text: 'Грунт наносят на очищенное обеспыленное основание при температуре выше +5 °C.' });
+
+      return {
+        main: {
+          label: 'Нужно грунтовки',
+          value: C.fmt(cans, 0) + ' ' + C.plural(cans, 'канистра', 'канистры', 'канистр'),
+          sub: C.fmt(volume, 2) + ' л · ' + C.fmt(v.area, 0) + ' м² · ' + v.sloi + ' сл.'
+        },
+        rows: rows,
+        formula: formula,
+        notes: notes
+      };
+    }
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+<!-- Яндекс.Метрика -->
+<script>
+  (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+  m[i].l=1*new Date();
+  for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+  k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+  (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+  ym(114374906, "init", {clickmap:true, trackLinks:true, accurateTrackBounce:true});
+</script>
+</body>
+</html>
