@@ -128,6 +128,7 @@ p { margin: 0 0 12px; }
 
 .hero { padding: 40px 0 10px; }
 .hero .lead { margin-bottom: 0; }
+.hero .lead { max-width: none; }
 
 .badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
 .badges li {
@@ -336,6 +337,9 @@ p { margin: 0 0 12px; }
 /* ---------- контентные блоки ---------- */
 
 .section { margin: 40px 0; }
+
+.section:not(.prose) > ul, .section:not(.prose) > ol { margin: 0 0 14px; padding-left: 22px; }
+.section:not(.prose) > ul > li, .section:not(.prose) > ol > li { margin-bottom: 6px; }
 .section--muted { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
 
 .faq { margin: 0; padding: 0; }
