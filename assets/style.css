@@ -363,6 +363,12 @@ p { margin: 0 0 12px; }
 .data-table tbody tr:last-child td { border-bottom: 0; }
 .data-table tbody tr:nth-child(even) td { background: #fbfcfd; }
 .data-table caption { caption-side: bottom; text-align: left; color: var(--muted); font-size: 12.5px; padding: 8px 2px 0; }
+.data-table--wrap th, .data-table--wrap td { white-space: normal; }
+.data-table--wrap th:nth-child(1), .data-table--wrap td:nth-child(1) { width: 17%; }
+.data-table--wrap th:nth-child(2), .data-table--wrap td:nth-child(2) { width: 20%; }
+.data-table--wrap th:nth-child(3), .data-table--wrap td:nth-child(3) { width: 18%; }
+.data-table--wrap th:nth-child(4), .data-table--wrap td:nth-child(4) { width: 13%; }
+.data-table--wrap th:last-child, .data-table--wrap td:last-child { width: 32%; text-align: left; }
 
 
 .faq { margin: 0; padding: 0; }
