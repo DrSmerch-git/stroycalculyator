@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 510" width="480" height="510" role="img" aria-labelledby="t2 d2">
+<title id="t2">Раскладка плитки 30 на 60 на стене</title>
+<desc id="d2">Стена 2 на 2,7 метра, плитка 30 на 60 сантиметров: три полных столбца и подрезка 20 сантиметров у правого края, девять подрезанных плиток.</desc>
+<defs><pattern id="cut" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#fdf4e3"/><line x1="0" y1="0" x2="0" y2="8" stroke="#e7c99a" stroke-width="3"/></pattern></defs>
+<rect width="480" height="510" fill="#fff"/>
+<rect x="120" y="70" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="204" y="70" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="288" y="70" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="372" y="70" width="28" height="42" fill="url(#cut)" stroke="#b45309" stroke-width="1"/>
+<rect x="120" y="112" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="204" y="112" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="288" y="112" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="372" y="112" width="28" height="42" fill="url(#cut)" stroke="#b45309" stroke-width="1"/>
+<rect x="120" y="154" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="204" y="154" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="288" y="154" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="372" y="154" width="28" height="42" fill="url(#cut)" stroke="#b45309" stroke-width="1"/>
+<rect x="120" y="196" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="204" y="196" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="288" y="196" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="372" y="196" width="28" height="42" fill="url(#cut)" stroke="#b45309" stroke-width="1"/>
+<rect x="120" y="238" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="204" y="238" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="288" y="238" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="372" y="238" width="28" height="42" fill="url(#cut)" stroke="#b45309" stroke-width="1"/>
+<rect x="120" y="280" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="204" y="280" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="288" y="280" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="372" y="280" width="28" height="42" fill="url(#cut)" stroke="#b45309" stroke-width="1"/>
+<rect x="120" y="322" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="204" y="322" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="288" y="322" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="372" y="322" width="28" height="42" fill="url(#cut)" stroke="#b45309" stroke-width="1"/>
+<rect x="120" y="364" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="204" y="364" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="288" y="364" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="372" y="364" width="28" height="42" fill="url(#cut)" stroke="#b45309" stroke-width="1"/>
+<rect x="120" y="406" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="204" y="406" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="288" y="406" width="84" height="42" fill="#f7fafc" stroke="#d7dee7" stroke-width="1"/>
+<rect x="372" y="406" width="28" height="42" fill="url(#cut)" stroke="#b45309" stroke-width="1"/>
+<rect x="120" y="70" width="280" height="378" fill="none" stroke="#0e7c66" stroke-width="2"/>
+<text x="260" y="42" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#5f6b7a">2,0 м</text>
+<line x1="120" y1="48" x2="400" y2="48" stroke="#c3ccd6"/>
+<line x1="120" y1="44" x2="120" y2="52" stroke="#c3ccd6"/>
+<line x1="400" y1="44" x2="400" y2="52" stroke="#c3ccd6"/>
+<text x="440" y="259" transform="rotate(-90 440 259)" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#5f6b7a">2,7 м</text>
+<line x1="426" y1="70" x2="426" y2="448" stroke="#c3ccd6"/>
+<text x="120" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#5f6b7a">плитка 30 × 60 см</text>
+<text x="120" y="486" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#92400e">Последние 20 см - подрезка: 9 плиток из 36</text>
+</svg>

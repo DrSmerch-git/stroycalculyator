@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img" aria-labelledby="t1 d1">
+<title id="t1">Развёртка стен ванной 2 на 2 метра</title>
+<desc id="d1">Четыре стены шириной 2 метра и высотой 2,7 метра; на одной стене дверь 0,8 на 2 метра. Площадь стен без двери 20 квадратных метров.</desc>
+<rect width="720" height="330" fill="#fff"/>
+<rect x="36" y="48" width="150" height="203" fill="#f7faf9" stroke="#0e7c66" stroke-width="1.5"/>
+<text x="111" y="38" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#5f6b7a">2,0 м</text>
+<line x1="36" y1="43" x2="186" y2="43" stroke="#c3ccd6" stroke-width="1"/>
+<line x1="36" y1="40" x2="36" y2="46" stroke="#c3ccd6" stroke-width="1"/>
+<line x1="186" y1="40" x2="186" y2="46" stroke="#c3ccd6" stroke-width="1"/>
+<rect x="200" y="48" width="150" height="203" fill="#f7faf9" stroke="#0e7c66" stroke-width="1.5"/>
+<text x="275" y="38" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#5f6b7a">2,0 м</text>
+<line x1="200" y1="43" x2="350" y2="43" stroke="#c3ccd6" stroke-width="1"/>
+<line x1="200" y1="40" x2="200" y2="46" stroke="#c3ccd6" stroke-width="1"/>
+<line x1="350" y1="40" x2="350" y2="46" stroke="#c3ccd6" stroke-width="1"/>
+<rect x="364" y="48" width="150" height="203" fill="#f7faf9" stroke="#0e7c66" stroke-width="1.5"/>
+<text x="439" y="38" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#5f6b7a">2,0 м</text>
+<line x1="364" y1="43" x2="514" y2="43" stroke="#c3ccd6" stroke-width="1"/>
+<line x1="364" y1="40" x2="364" y2="46" stroke="#c3ccd6" stroke-width="1"/>
+<line x1="514" y1="40" x2="514" y2="46" stroke="#c3ccd6" stroke-width="1"/>
+<rect x="528" y="48" width="150" height="203" fill="#f7faf9" stroke="#0e7c66" stroke-width="1.5"/>
+<text x="603" y="38" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#5f6b7a">2,0 м</text>
+<line x1="528" y1="43" x2="678" y2="43" stroke="#c3ccd6" stroke-width="1"/>
+<line x1="528" y1="40" x2="528" y2="46" stroke="#c3ccd6" stroke-width="1"/>
+<line x1="678" y1="40" x2="678" y2="46" stroke="#c3ccd6" stroke-width="1"/>
+<rect x="200" y="101" width="60" height="150" fill="#fffdf7" stroke="#b45309" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="230" y="163" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#92400e">дверь</text>
+<text x="230" y="179" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#92400e">0,8 × 2,0</text>
+<text x="230" y="195" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#92400e">1,6 м²</text>
+<text x="111" y="245" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0a5f4f">5,4 м²</text>
+<text x="275" y="70" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0a5f4f">5,4 м²</text>
+<text x="439" y="245" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0a5f4f">5,4 м²</text>
+<text x="603" y="245" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0a5f4f">5,4 м²</text>
+<line x1="26" y1="48" x2="26" y2="251" stroke="#c3ccd6" stroke-width="1"/>
+<line x1="22" y1="48" x2="30" y2="48" stroke="#c3ccd6" stroke-width="1"/>
+<line x1="22" y1="251" x2="30" y2="251" stroke="#c3ccd6" stroke-width="1"/>
+<text x="15" y="149" transform="rotate(-90 15 149)" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#5f6b7a">2,7 м</text>
+<text x="36" y="292" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#5f6b7a">Сумма стен: 4 × 5,4 = 21,6 м²</text>
+<text x="36" y="315" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0a5f4f">Минус дверь 1,6 м² - остаётся 20 м² облицовки</text>
+</svg>
